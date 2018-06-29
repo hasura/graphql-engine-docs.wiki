@@ -10,7 +10,7 @@
 * Commit and push the above change.
 * (_One time thing_) Add a remote to deploy to by:
   * For Staging: `git remote add hasura-stg-docs-graphql ssh://hasura@docs-graphql.hasura-stg.hasura-app.io/~/git/docs-graphql/`
-  * For Production: `git remote add hasura-prod-docs-graphql ssh://hasura@docs.hasura.io/~/git/docs/`
+  * For Production: `git remote add hasura-prod-docs-graphql ssh://hasura@docs-graphql.hasura.io/~/git/docs-graphql/`
 * (_One time thing_) Get your public key added to hasura-stg or hasura-prod cluster to allow pushing
 * Deploy all **release-x** / **stg-release-x** type branches by: 
   * For Staging: `git push hasura-stg-docs-graphql master` (**Note:** Force push using `-f` might be needed)
