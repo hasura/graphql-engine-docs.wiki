@@ -9,7 +9,7 @@
   * For Production: `Dockerfile_prod`
 * Commit and push the above change.
 * (_One time thing_) Add a remote to deploy to by:
-  * For Staging: `git remote add hasura-stg-docs-graphql ssh://hasura@docs.hasura-stg.hasura-app.io/~/git/docs/`
+  * For Staging: `git remote add hasura-stg-docs-graphql ssh://hasura@docs-graphql.hasura-stg.hasura-app.io/~/git/docs-graphql/`
   * For Production: `git remote add hasura-prod-docs-graphql ssh://hasura@docs.hasura.io/~/git/docs/`
 * (_One time thing_) Get your public key added to hasura-stg or hasura-prod cluster to allow pushing
 * Deploy all **release-x** / **stg-release-x** type branches by: 
